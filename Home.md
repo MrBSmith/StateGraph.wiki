@@ -9,6 +9,6 @@ You will find here a per class documentation, as well as a tutorial that explain
 
 # Classes
 
-- [StateMachine](https://github.com/MrBSmith/StateGraph/wiki/StateMachine)
-- [State](https://github.com/MrBSmith/StateGraph/wiki/State)
-- [PushdownAutomata](some-link.com)
+- [StateMachine](StateMachine)
+- [State](State)
+- [PushdownAutomata](PushdownAutomata)
