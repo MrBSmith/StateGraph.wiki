@@ -5,7 +5,7 @@ You will find here a per class documentation, as well as a tutorial that explain
 
 # Tutorials
 
-- [GraphEditor](some-link.com)
+- [GraphEditor](GraphEditor)
 
 # Classes
 
