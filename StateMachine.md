@@ -3,7 +3,7 @@ Inherit from [State](State)
 An implementation of the State -or Finite State Machine- design pattern.
 Each state is represented by a node, inheriting the `State` class and must be a child node of a StateMachine node.
 
-This class is responsible for keeping trace of the state the entity is in, executing the States `enter_state`, `exit_state` & `update_state` callbacks, 
+This class is responsible for keeping trace of the state the entity is in, executing the [States](State) `enter_state`, `exit_state` & `update_state` callbacks, 
 and triggering the States connexions & standalone_triggers.
 (see the `StateGraph` tutorial for more information on these).
 
@@ -13,7 +13,7 @@ The default state is always the first child of this node, unless default_state_p
 
 States Machines can also be nested.
 
-In that case the StateMachine behave also as a State, and the enter_state callback is called recursivly.
+In that case the StateMachine behave also as a [State](State), and the enter_state callback is called recursivly.
 Note that nested StateMachines that are not the current_state of their parent should have their current_state to null.
 That is why the exit_state function of the StateMachine is setting the current state to null.
 
@@ -73,7 +73,7 @@ Emitted when a state is beeing entered. Emitted right before calling the `enter_
 
 `state_entered_recursive(State state)`
 
-Emitted when a state is beeing entered or when of of its children State is entered (recursively).
+Emitted when a state is beeing entered or when of of its children [State](State) is entered (recursively).
 Emitted right before calling the `enter_state()` callback of the state.
 
 <br>
@@ -98,7 +98,7 @@ Emitted when a State is added in the scene tree as a child of this StateMachine.
 
 `state_removed(State state)`
 
-Emitted when a State is removed from the scene tree as a child of this StateMachine. Emitted only in the editor.
+Emitted when a [State](State) is removed from the scene tree as a child of this StateMachine. Emitted only in the editor.
 
 
 ---
@@ -107,19 +107,19 @@ Emitted when a State is removed from the scene tree as a child of this StateMach
 
 `State get_state()`
 
-Returns the current state
+Returns the current [State](State).
 
 <br>
 
 `String get_state_name()`
 
-Returns the name of the current state, or an empty string if the current state is null.
+Returns the name of the current [State](State), or an empty string if the current state is null.
 
 <br>
 
 `String set_state(state)`
 
-Change the current state to the given one.
+Change the current [State](State) to the given one.
 You can give to this function, either the reference to the state you want to go in, or a String reprensenting its name.
 
 <br>
@@ -132,14 +132,14 @@ Set the state based on the id of the state (id of the node, ie position in the h
 
 `State get_state_by_name(String state_name)`
 
-Returns the reference of a child State of this StateMachine with the given state_name. 
-Returns null if no corresponding State exists.
+Returns the reference of a child [State](State) of this StateMachine with the given state_name. 
+Returns null if no corresponding [State](State) exists.
 
 <br>
 
 `bool has_state(String state_name)`
 
-Returns true if this StateMachine have a State named state_name.
+Returns true if this StateMachine have a [State](State) named state_name.
 
 <br>
 
@@ -171,7 +171,7 @@ Returns the first StateAnimationHandler it finds as a child of this StateMachine
 
 `void enter_state()`
 
-Override of the virtual method of the `State` class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
+Override of the virtual method of the [State](State) class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
 Resets the state to the default_state if the reset_to_default property is true, or if the current_state is null.
 Else: calls the enter_state() of the current state again.
 
@@ -179,21 +179,21 @@ Else: calls the enter_state() of the current state again.
 
 `void exit_state()`
 
-Override of the virtual method of the `State` class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
+Override of the virtual method of the [State](State) class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
 Sets the current_state to null.
 
 <br>
 
 `void update_state(float delta)`
 
-Override of the virtual method of the `State` class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
+Override of the virtual method of the [State](State) class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
 Call the update_state of the current_state
 
 <br>
 
 `bool is_current_state()`
 
-Override of the virtual method of the `State` class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
+Override of the virtual method of the [State](State) class. Applies only if this StateMachine is nested (If its a child of another StateMachine).
 Check if this StateMachine is the current_state of its parent, and its parent of it own parent, recursively.
 
 
