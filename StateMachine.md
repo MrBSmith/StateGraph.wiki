@@ -1,3 +1,5 @@
+Inherit from [State](State)
+
 An implementation of the State -or Finite State Machine- design pattern.
 Each state is represented by a node, inheriting the `State` class and must be a child node of a StateMachine node.
 
