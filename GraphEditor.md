@@ -7,5 +7,5 @@ Whenever the prerequisites of the transition are fulfilled, the (StateMachine)[S
 
 **Connexions** consists of a link between two [States](State) with an arrow to indicate the direction of the connexion.
 The connexion connects a **Form** [State](State) to a **To** [State](State). 
-**Connexions conditions & events are checked only when the (StateMachine)[StateMachine]'s current_state is the *From* [States](State) of the connexion.**
+**Connexions conditions & events are checked only when the (StateMachine)[StateMachine] current_state is the *From* [States](State) of the connexion.**
 If the current prerequisites are fullfiled
