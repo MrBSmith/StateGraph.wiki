@@ -55,6 +55,7 @@ You can add them by selecting a State node in the graph, then clicking the *Add 
 
 ![image](https://user-images.githubusercontent.com/34774144/169610552-4e70b7b4-5030-492c-a4e4-486123848814.png)
 
-Once you have done that, an icon will appear on the top left corner of the state node. If you select it, you can edit its **events** exactly the same way you would for connexions.
+Once you have done that, an icon will appear on the top left corner of the state node. If you select it, you can edit the standalone trigger exactly the same way you would for connexions.
 
-![image](https://user-images.githubusercontent.com/34774144/169612084-0108267e-49ad-449c-a621-60c006c69375.png)
+![image](https://user-images.githubusercontent.com/34774144/169612257-4af27ee7-5f9a-454c-b96b-45bc5ebba4a4.png)
+
