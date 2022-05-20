@@ -24,6 +24,9 @@ Whenever an **Event** is called, if all its conditions are true; the [StateMachi
 
 A connexion might carry multiples **Events**. Only one need to be fullfiled at a time for the transition to operate.
 
+The way this system is designed prevent you from making too much spaghetti with your graph, as only one connexion can carry all the events & conditions you need.
+
+
 <br>
 
 
