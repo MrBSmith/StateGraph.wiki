@@ -14,7 +14,17 @@ The [StateMachine](StateMachine) will change its state to the **To** [State](Sta
 The prerequisites consists of one or more **Events**.
 **Events** defines when the connexion should be checked. Its **Trigger** value defines the signal that should be awaited for and the **Emitter Path**  the path to the node emitting the signal, relative to the **From** [State](State). By default the **Emitter Path** will be the path to the root of the scene.
 
+If the **Trigger** is set to `process` the event will be check at each physics tick.
 
+**Events** can also carry as many **Conditions** you want.
+**Conditions** consists of a *Condition* String that must be a condition you would write in GDscript like `velocity.y > 0.0` for exemple.
+**Conditions** also have a **Path** that defines to which node the condition should be asked to. By default the path is the path to the root of the scene too.
+
+Whenever an **Event** is called, if all its conditions are true; the [StateMachine](StateMachine) will operate the transition.
+
+A connexion might carry multiples **Events**. Only one need to be fullfiled at a time for the transition to operate.
+
+<br>
 
 
 **Connexions conditions & events are checked only when the [StateMachine](StateMachine)'s current_state is the *From* [States](State) of the connexion.**
