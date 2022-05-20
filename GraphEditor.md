@@ -6,7 +6,7 @@ There is two types of transitions you can create and edit: **connexions** and **
 Whenever the prerequisites of the transition are fulfilled, the [StateMachine](StateMachine) will automatically change its state accordingly.
 
 **Connexions** consists of a link between two [States](State) with an arrow to indicate the direction of the connexion.
-The connexion connects a **Form** [State](State) to a **To** [State](State). 
+The connexion connects a **From** [State](State) to a **To** [State](State). 
 
 If the prerequisites are fulfilled, and the *current_state* of the [StateMachine](StateMachine) is the **Form** [State](State) of the connexion.
 The [StateMachine](StateMachine) will change its state to the **To** [State](State).
