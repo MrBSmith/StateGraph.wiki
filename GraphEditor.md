@@ -5,6 +5,8 @@ The StateGraph is a editor that manage and edit [State](State) transitions in th
 There is two types of transitions you can create and edit: **connexions** and **standalone triggers**.
 Whenever the prerequisites of the transition are fulfilled, the [StateMachine](StateMachine) will automatically change its state accordingly.
 
+<br>
+
 ## Connexions
 
 **Connexions** consists of a link between two [States](State) with an arrow to indicate the direction of the connexion.
@@ -17,6 +19,7 @@ You can add them by right clicking on a State Node in the graph, dragging and re
 If the prerequisites are fulfilled, and the *current_state* of the [StateMachine](StateMachine) is the **Form** [State](State) of the connexion.
 The [StateMachine](StateMachine) will change its state to the **To** [State](State).
 
+<br>
 
 ## Events & Conditions
 
@@ -45,9 +48,7 @@ The way this system is designed prevents you from making too much spaghetti with
 
 **Connexions conditions & events are checked only when the [StateMachine](StateMachine)'s current_state is the *From* [States](State) of the connexion.**
 
-
-**Standalone Tiggers**
-
+<br>
 
 ## Standalone Triggers
 
