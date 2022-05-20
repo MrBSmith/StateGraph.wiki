@@ -8,6 +8,8 @@ Whenever the prerequisites of the transition are fulfilled, the [StateMachine](S
 **Connexions** consists of a link between two [States](State) with an arrow to indicate the direction of the connexion.
 The connexion connects a **From** [State](State) to a **To** [State](State). 
 
+![image](https://user-images.githubusercontent.com/34774144/169609372-393d8e5d-8b24-43b5-9171-f69d8cbafda0.png)
+
 If the prerequisites are fulfilled, and the *current_state* of the [StateMachine](StateMachine) is the **Form** [State](State) of the connexion.
 The [StateMachine](StateMachine) will change its state to the **To** [State](State).
 
