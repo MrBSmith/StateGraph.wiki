@@ -22,6 +22,12 @@ If the **Trigger** is set to `process` the event will be check at each physics t
 **Conditions** consists of a *Condition* String that must be a condition you would write in GDscript like `velocity.y > 0.0` for exemple.
 **Conditions** also have a **Path** that defines to which node the condition should be asked to. By default the path is the path to the root of the scene too.
 
+
+![image](https://user-images.githubusercontent.com/34774144/169609590-d5f37e57-9fe6-4a3d-ae55-68c901c44ddf.png)
+
+
+
+
 Whenever an **Event** is called, if all its conditions are true; the [StateMachine](StateMachine) will operate the transition.
 
 A connexion might carry multiples **Events**. Only one need to be fullfiled at a time for the transition to operate.
