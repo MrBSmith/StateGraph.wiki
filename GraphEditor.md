@@ -47,4 +47,14 @@ The way this system is designed prevents you from making too much spaghetti with
 
 ## Standalone Triggers
 
+**Standalone triggers** works in a very similar way connexions does.
+It uses the same event & conditions system, but the difference is that their **Events** are triggered, no matter what state the [StateMachine](StateMachine) is in.
+
+
+You can add them by selecting a State node in the graph, then clicking the *Add standalone trigger* button a the top left of the **GraphEditor**.
+
 ![image](https://user-images.githubusercontent.com/34774144/169610552-4e70b7b4-5030-492c-a4e4-486123848814.png)
+
+Once you have done that, an icon will appear on the top left corner of the state node. If you select it, you can edit its **events** exactly the same way you would for connexions.
+
+![image](https://user-images.githubusercontent.com/34774144/169612084-0108267e-49ad-449c-a621-60c006c69375.png)
