@@ -23,6 +23,8 @@ The [StateMachine](StateMachine) will change its state to the **To** [State](Sta
 
 ## Events & Conditions
 
+You can edit a connexion by clicking on it, and then
+
 
 The prerequisites consists of one or more **Events**.
 **Events** defines when the connexion should be checked. Its **Trigger** value defines the signal that should be awaited for and the **Emitter Path**,  the path to the node emitting the signal, relative to the **From** [State](State). By default the **Emitter Path** will be the path to the root of the scene.
