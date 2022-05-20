@@ -5,8 +5,12 @@ The StateGraph is a editor that manage and edit [State](State) transitions in th
 There is two types of transitions you can create and edit: **connexions** and **standalone triggers**.
 Whenever the prerequisites of the transition are fulfilled, the [StateMachine](StateMachine) will automatically change its state accordingly.
 
+## Connexions
+
 **Connexions** consists of a link between two [States](State) with an arrow to indicate the direction of the connexion.
 The connexion connects a **From** [State](State) to a **To** [State](State). 
+
+You can add them by right clicking on a State Node in the graph, dragging and releasing the click on the destination node.
 
 ![image](https://user-images.githubusercontent.com/34774144/169609372-393d8e5d-8b24-43b5-9171-f69d8cbafda0.png)
 
@@ -22,10 +26,7 @@ If the **Trigger** is set to `process` the event will be check at each physics t
 **Conditions** consists of a *Condition* String that must be a condition you would write in GDscript like `velocity.y > 0.0` for exemple.
 **Conditions** also have a **Path** that defines to which node the condition should be asked to. By default the path is the path to the root of the scene too.
 
-
 ![image](https://user-images.githubusercontent.com/34774144/169609590-d5f37e57-9fe6-4a3d-ae55-68c901c44ddf.png)
-
-
 
 
 Whenever an **Event** is called, if all its conditions are true; the [StateMachine](StateMachine) will operate the transition.
@@ -39,3 +40,11 @@ The way this system is designed prevents you from making too much spaghetti with
 
 
 **Connexions conditions & events are checked only when the [StateMachine](StateMachine)'s current_state is the *From* [States](State) of the connexion.**
+
+
+**Standalone Tiggers**
+
+
+## Standalone Triggers
+
+![image](https://user-images.githubusercontent.com/34774144/169610552-4e70b7b4-5030-492c-a4e4-486123848814.png)
